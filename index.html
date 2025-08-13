@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Typing Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>⌨️ Typing Challenge</h1>
+
+  <div id="settings">
+    <label for="timeSelect">⏳ Choose Game Time:</label>
+    <select id="timeSelect">
+      <option value="30">30 Seconds</option>
+      <option value="60">1 Minute</option>
+      <option value="120">2 Minutes</option>
+      <option value="180">3 Minutes</option>
+    </select>
+    <button id="startBtn">Start Game</button>
+  </div>
+
+  <div id="game" style="display:none;">
+    <div id="score">Score: 0</div>
+    <div id="timer">Time Left: 0s</div>
+    <div id="word">Loading...</div>
+    <input type="text" id="input" placeholder="Type the word here" autofocus autocomplete="off" />
+    <div id="game-over"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

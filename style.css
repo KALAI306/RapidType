@@ -1,0 +1,101 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 30px;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+#settings {
+  background: rgba(255,255,255,0.15);
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+#settings select, #settings button {
+  padding: 8px 12px;
+  font-size: 16px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+}
+
+#settings button {
+  background: #28a745;
+  color: white;
+  cursor: pointer;
+}
+
+#settings button:hover {
+  background: #218838;
+}
+
+#game {
+  background: rgba(0,0,0,0.2);
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+}
+
+#word {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+#input {
+  font-size: 20px;
+  padding: 10px;
+  width: 100%;
+  text-align: center;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+}
+
+#score, #timer {
+  font-size: 20px;
+  margin: 10px;
+}
+
+#game-over {
+  font-size: 28px;
+  color: yellow;
+  margin-top: 20px;
+  display: none;
+  font-weight: bold;
+}
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; /* Centers vertically */
+  gap: 20px; /* Space between elements */
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  min-width: 350px;
+}
+
+#input {
+  font-size: 20px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  text-align: center;
+  width: 80%;
+  max-width: 250px;
+}
